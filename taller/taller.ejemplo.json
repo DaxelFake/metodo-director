@@ -1,0 +1,9 @@
+{
+  "repo": "~/proyectos/mi-app",
+  "rama_base": "main",
+  "copias": "~/Taller",
+  "copiar_a_cada_copia": ["local.properties"],
+  "motores": ["codex", "antigravity", "claude"],
+  "modelo_claude": "sonnet",
+  "max_claude_a_la_vez": 1
+}
